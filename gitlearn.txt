@@ -24,9 +24,35 @@ git init
 
 git status
 git add 
-git commit -m "text" ( Foe every commit the id will be created like this  6c535a8 it is called as hash )
+git commit -m "text" ( For every commit the id will be created like this  6c535a8 it is called as hash )
 git log -> to see all the history
 git add . 
 git commit -m"comments to be added"
+
+// To go for the previous version commit 
+
+git checkout hashvaluenumner ( it can be taken from the git log command)
+
+One important concept: Detached HEAD
+When you successfully checkout a commit using its hash, Git puts you in a state called Detached HEAD.
+Normal situation
+HEAD -> main branch ->Latest commit
+
+After checking out an older commit-> HEAD -> Old commit (not attached to a branch)
+
+
+// To comeback again to the current working from checkout to current one
+
+git checkout main
+
+// git checkout -f main
+Command	                    Usage
+git checkout main	        Normal branch switching
+git checkout -f main	    Force branch switching; discard conflicting local changes
+git stash	                Temporarily save uncommitted changes
+git checkout -b feature	    Create and switch to a new branch
+
+
+
 
 
