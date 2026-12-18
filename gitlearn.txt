@@ -24,5 +24,9 @@ git init
 
 git status
 git add 
-git commit -m "text"
+git commit -m "text" ( Foe every commit the id will be created like this  6c535a8 it is called as hash )
+git log -> to see all the history
+git add . 
+git commit -m"comments to be added"
+
 
