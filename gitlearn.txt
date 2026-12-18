@@ -53,6 +53,10 @@ git stash	                Temporarily save uncommitted changes
 git checkout -b feature	    Create and switch to a new branch
 
 
+// Using via github
+
+git remote add origin https://github.com/Dharani7899/Git-Tutorial.git
+
 
 
 
