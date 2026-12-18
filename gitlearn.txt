@@ -1,0 +1,28 @@
+//To config the git in our system
+
+git config --global user.name "Dharani"
+git config --global user.email "Dharanikarthikeyan.k@gmail.com"
+
+// to display the username and email
+
+git config user.name
+git config user.email
+
+// To clear the terminal 
+
+git clear
+
+// To change the default branch as main from master
+
+git config --global init.defaultBranch main
+
+// To initialize the git rpo
+
+git init
+
+// To check the status of the files 
+
+git status
+git add 
+git commit -m "text"
+
