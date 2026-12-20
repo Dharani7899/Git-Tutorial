@@ -63,7 +63,19 @@ git remote add origin https://github.com/Dharani7899/Git-Tutorial.git
 Ahead = Local commits are more than remote commits.
 Behind = Remote commits are more than local commits.
 
+How do we know which is local and which is remote?
+Term	                                 Meaning
+Your                                        branch	Your current local branch (main)
+origin	                                    Nickname given to your remote repository (GitHub)
+origin/main                              	Remote main branch on GitHub
 
+- main = Local branch.
+- origin/main = Remote tracking branch.
+- ahead 1 = One local commit hasn't been pushed.
 
+// Branches in git 
 
+To create new branch - git branch branchname
+To change to new branch - git checkout branchname
+To do the above two options in single command - git checkout -b  branchname 
 
