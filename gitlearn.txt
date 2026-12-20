@@ -78,4 +78,18 @@ origin/main                              	Remote main branch on GitHub
 To create new branch - git branch branchname
 To change to new branch - git checkout branchname
 To do the above two options in single command - git checkout -b  branchname 
+git push -u origin branch-1 – Pushes the local branch-1 to the remote GitHub repository and sets origin/branch-1 as its upstream tracking branch for future push and pull operations.
 
+//Creating a new branch from a source branch copies its current project state and commit history into the new branch
+
+//Create a new branch called new-bug using the existing branch bug as its starting point.
+
+- git branch → Git command to create a branch.
+- new-bug → Name of the new branch.
+- bug → Existing source branch from which the new branch is created.
+
+
+// Git pull command
+
+Get the latest changes from the main branch of my GitHub repository and update my current local main branch.
+git pull origin main
